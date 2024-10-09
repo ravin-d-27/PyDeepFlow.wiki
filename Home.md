@@ -3,6 +3,12 @@
 
 Welcome to **PyDeepFlow**, a lightweight and flexible Python framework for building deep learning models. This project is designed to provide users with the tools necessary to define and train custom Artificial Neural Networks (ANNs) with ease. Whether you're a beginner or an experienced ML practitioner, PyDeepFlow offers both CPU and GPU support, intuitive function abstractions, and comprehensive support for popular loss functions, activation functions, and learning rate schedules.
 
+### **Author**
+
+**Author Name**: Ravin D  
+**GitHub**: [ravin-d-27](https://github.com/ravin-d-27)  
+**Email**: ravin.d3107@outlook.com
+
 ### Key Features:
 - **Simplicity**: Designed for ease of use, making it accessible to beginners.
 - **Easy-to-use API**: Build custom multi-layer perceptrons with minimal code.
