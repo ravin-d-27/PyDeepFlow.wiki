@@ -40,4 +40,4 @@ model.fit(epochs=50, learning_rate=0.001)
 
 That's it! You’ve trained your first model using PyDeepFlow!
 
-For more detailed examples and advanced setups, head over to the [Examples](#examples) section.
+For more detailed examples and advanced setups, head over to the [Examples](https://github.com/ravin-d-27/PyDeepFlow/wiki/Examples) section.
