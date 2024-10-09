@@ -12,8 +12,8 @@ Welcome to **PyDeepFlow**, a lightweight and flexible Python framework for build
 
 To learn more about how to use PyDeepFlow, explore the sections below:
 
-1. [Getting Started](#getting-started)
-2. [Core Functions](#core-functions)
-3. [Hyperparameters](#hyperparameters)
-4. [Examples](#examples)
-5. [Advanced Features](#advanced-features)
+1. [Getting Started](https://github.com/ravin-d-27/PyDeepFlow/wiki/Getting-Started)
+2. [Core Functions](https://github.com/ravin-d-27/PyDeepFlow/wiki/Core-Functions)
+3. [Hyper Parameters](https://github.com/ravin-d-27/PyDeepFlow/wiki/Hyperparameters)
+4. [Examples](https://github.com/ravin-d-27/PyDeepFlow/wiki/Examples)
+5. [Advanced Features](https://github.com/ravin-d-27/PyDeepFlow/wiki/Advanced-Features)
