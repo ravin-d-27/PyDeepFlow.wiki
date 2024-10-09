@@ -33,6 +33,6 @@ model = Multi_Layer_ANN(X_train, y_train, hidden_layers=[64, 32], activations=['
 model.fit(epochs=50, learning_rate=0.001)
 ```
 
-For more advanced examples, refer to the [Advanced Features](#advanced-features) section.
+For more advanced examples, refer to the [Advanced Features](https://github.com/ravin-d-27/PyDeepFlow/wiki/Advanced-Features) section.
 
 ---
