@@ -9,6 +9,15 @@ Welcome to **PyDeepFlow**, a lightweight and flexible Python framework for build
 **GitHub**: [ravin-d-27](https://github.com/ravin-d-27)  
 **Email**: ravin.d3107@outlook.com
 
+### **Contributors**
+
+Thanks to these amazing people for contributing to this project:
+
+<a href="https://github.com/ravin-d-27/PyDeepFlow/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=ravin-d-27/PyDeepFlow" />
+</a>
+
+
 ### Key Features:
 - **Simplicity**: Designed for ease of use, making it accessible to beginners.
 - **Easy-to-use API**: Build custom multi-layer perceptrons with minimal code.
